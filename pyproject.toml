@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "be-utils"
+version = "0.3.0"
+description = "Petits outils perso : arrondis en euros, NISS belge"
+authors = [{ name = "Kevin" }]
+requires-python = ">=3.9"
